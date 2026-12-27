@@ -58,14 +58,14 @@ def render():
                 f'<div class="workflow-text">{text}</div></div>',
                 unsafe_allow_html=True,
             )
-        st.caption("AI synthesis and live literature retrieval are not connected in this prototype.")
+        st.caption("Live literature retrieval is available; AI synthesis is not connected yet.")
 
     st.markdown("<div id='features' style='height:35px'></div>", unsafe_allow_html=True)
     st.markdown('<div class="eyebrow">BUILT FOR EVIDENCE-BASED EXPLORATION</div>', unsafe_allow_html=True)
     st.subheader("From scattered papers to a structured view")
     feature_cols = st.columns(3)
     features = [
-        ("⌕", "Search literature", "Explore a curated local demo corpus with practical study filters."),
+        ("⌕", "Search literature", "Search live Europe PMC and OpenAlex records with practical study filters."),
         ("◈", "Compare evidence", "See study designs, limitations, and confidence cues in one workspace."),
         ("◇", "Spot what is missing", "Organize candidate research gaps for expert review—not as verified claims."),
     ]

@@ -1,7 +1,5 @@
 """Illustrative local data and session-state helpers for the prototype."""
 
-from datetime import date
-
 
 DEMO_PAPERS = [
     {
@@ -112,22 +110,13 @@ def initialize_state():
     defaults = {
         "current_page": "Home",
         "research_query": "",
-        "search_results": DEMO_PAPERS[:],
-        "research_history": [
-            {
-                "question": "How are digital tools used in hypertension care?",
-                "date": date(2026, 12, 20).isoformat(),
-                "paper_count": 8,
-                "status": "Demo project",
-            },
-            {
-                "question": "What is known about external validation of sepsis alerts?",
-                "date": date(2026, 12, 12).isoformat(),
-                "paper_count": 12,
-                "status": "Demo project",
-            },
-        ],
+        "search_results": [],
+        "selected_paper": None,
+        "search_sources": [],
+        "search_warnings": [],
+        "research_history": [],
         "generated_report": "",
+        "gemini_analyses": {},
     }
     import streamlit as st
 

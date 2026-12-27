@@ -40,11 +40,11 @@ elif page == "About":
     st.markdown('<div class="eyebrow">ABOUT THE PLATFORM</div>', unsafe_allow_html=True)
     st.title("ResearchLens AI")
     st.write(
-        "A presentation-ready prototype for exploring clinical research workflows. "
-        "This app currently uses a small, static illustrative dataset and does not connect "
-        "to PubMed, clinical databases, or an AI model."
+        "An academic research-assistance platform. Literature search retrieves source metadata "
+        "from Europe PMC and OpenAlex. The LangGraph research workflow analyzes retrieved "
+        "abstracts, validates citations, and pauses for human report approval."
     )
     st.warning(
-        "Not for clinical decision-making. Verify findings in original publications and "
-        "consult qualified professionals."
+        "Research assistance only—not a medical diagnosis tool or for clinical decision-making. "
+        "Verify retrieved records in their original publications and consult qualified professionals."
     )

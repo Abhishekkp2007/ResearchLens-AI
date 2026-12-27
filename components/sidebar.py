@@ -45,8 +45,8 @@ def render_sidebar():
                 st.rerun()
         st.markdown(
             '<div style="height:16px"></div><div class="callout">'
-            '<strong style="color:#EAF3FC">Prototype workspace</strong><br>'
-            '<span style="font-size:.8rem">Illustrative records only. No live search or AI connected.</span>'
+            '<strong style="color:#EAF3FC">Research workspace</strong><br>'
+            '<span style="font-size:.8rem">Live literature search and a human-reviewed LangGraph evidence workflow.</span>'
             "</div>",
             unsafe_allow_html=True,
         )
